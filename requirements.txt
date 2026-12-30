@@ -1,0 +1,2 @@
+# RFbase uses only the Python standard library; no pip packages are required.
+# External programs: rtl_433 (required), Universal Radio Hacker / urh (optional).
