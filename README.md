@@ -3,6 +3,7 @@
 **A lightweight, browser-based RF monitoring and capture interface for RTL-SDR, `rtl_433`, and Universal Radio Hacker (URH).**
 
 RFbase runs locally on a Linux computer such as a Raspberry Pi and provides a web dashboard for listening on selected sub-GHz bands, viewing decoded devices, saving signal captures, exporting compatible OOK/ASK captures as Flipper Sub-GHz `.sub` files, and opening captures in URH.
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/92a0faef-a1f8-4ac9-a9ba-b840132a0d69" />
 
 > **Release:** `v1.0.0` — initial public release. Please read the limitations and network-safety notes before use.
 
